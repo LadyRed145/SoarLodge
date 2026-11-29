@@ -2,7 +2,7 @@
 
 <img src="./Semana%206/public/favicon.svg" alt="Emblema oficial de Soarlodge" width="104" height="104" />
 
-# ☀️ SoarLodge.
+# ☀️ SoarLodge
 
 ### ✈️ Viajes con chispa. Aventuras a tu manera.
 
@@ -52,7 +52,7 @@ El recorrido conecta exploración, filtros, destinos favoritos y planificación 
 
 ## 🗂️ Estructura y versionado
 
-La entrega se organiza dentro de **`Semana 6/`**, separando interfaz, servicios mock, pruebas y configuración. El **único README** está en la raíz del repositorio; la aplicación, las APIs y sus pruebas están dentro de `Semana 6/`. El `.gitignore` también está en la raíz. Las evidencias de Semana 5 se conservan en su entrega anterior; este README documenta exclusivamente Semana 6.
+La entrega se organiza dentro de **`Semana 6/`**, separando interfaz, servicios mock, pruebas y configuración. El README principal está en la raíz del repositorio; la aplicación, las APIs y sus pruebas están dentro de `Semana 6/`. El `.gitignore` también está en la raíz. Las evidencias de Semana 5 se conservan en su entrega anterior; este README documenta exclusivamente Semana 6.
 
 ```text
 Soarlodge/
@@ -328,11 +328,6 @@ Las nueve capturas de Semana 6 se encuentran en `Semana 6/evidencias/`. Las evid
 | Cobertura de terminal | [📸 Parte 1](./Semana%206/evidencias/02_Cobertura_Terminal_Parte1.png) · [📸 Parte 2](./Semana%206/evidencias/02_Cobertura_Terminal_Parte2.png) · [📸 Parte 3](./Semana%206/evidencias/02_Cobertura_Terminal_Parte3.png) |
 | Informe HTML de Istanbul | [📸 Cobertura global](./Semana%206/evidencias/03_Cobertura_HTML.png) |
 
-<div align="center">
-
-<img src="./Semana%206/evidencias/03_Cobertura_HTML.png" alt="Informe de cobertura de Soarlodge: 97,20 % de sentencias, 91,37 % de ramas, 97,96 % de funciones y 98,72 % de líneas" width="900" />
-
-</div>
 
 | Flujo funcional | Brave (Chromium) | Firefox (Gecko) |
 | :--- | :--- | :--- |
