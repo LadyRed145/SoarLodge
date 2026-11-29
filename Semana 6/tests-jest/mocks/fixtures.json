@@ -1,0 +1,1935 @@
+{
+  "regions": [
+    {
+      "id": "america",
+      "name": "América"
+    },
+    {
+      "id": "europa",
+      "name": "Europa"
+    },
+    {
+      "id": "asia",
+      "name": "Asia"
+    },
+    {
+      "id": "africa",
+      "name": "África"
+    },
+    {
+      "id": "oceania",
+      "name": "Oceanía"
+    }
+  ],
+  "destinations": [
+    {
+      "id": "torres-del-paine",
+      "name": "Torres del Paine",
+      "country": "Chile",
+      "region": "america",
+      "location": "Patagonia chilena",
+      "label": "Naturaleza indómita",
+      "subtitle": "Donde la tierra se encuentra con el cielo.",
+      "description": "Montañas de granito, lagos turquesa y senderos que recorren algunos de los paisajes más impresionantes de la Patagonia.",
+      "activities": [
+        "Senderismo",
+        "Miradores",
+        "Fotografía de naturaleza",
+        "Observación de fauna"
+      ],
+      "bestSeason": "Primavera y verano austral",
+      "climate": "Frío y cambiante",
+      "image": "/destinations/torres-del-paine.svg",
+      "featured": true
+    },
+    {
+      "id": "kioto",
+      "name": "Kioto",
+      "country": "Japón",
+      "region": "asia",
+      "location": "Región de Kansai",
+      "label": "Historia viva",
+      "subtitle": "Tradición, jardines y calles por descubrir.",
+      "description": "Templos centenarios, bosques de bambú, jardines serenos y barrios que conservan la belleza del Japón tradicional.",
+      "activities": [
+        "Visitar templos",
+        "Paseos culturales",
+        "Gastronomía",
+        "Jardines tradicionales"
+      ],
+      "bestSeason": "Primavera y otoño",
+      "climate": "Templado estacional",
+      "image": "/destinations/kioto.svg",
+      "featured": true
+    },
+    {
+      "id": "reikiavik",
+      "name": "Reikiavik",
+      "country": "Islandia",
+      "region": "europa",
+      "location": "Suroeste de Islandia",
+      "label": "Paisajes extraordinarios",
+      "subtitle": "Fuego, hielo y noches inolvidables.",
+      "description": "Una puerta de entrada a campos de lava, aguas termales, cascadas y paisajes volcánicos que parecen de otro planeta.",
+      "activities": [
+        "Aguas termales",
+        "Excursiones a cascadas",
+        "Auroras boreales",
+        "Rutas geotérmicas"
+      ],
+      "bestSeason": "Verano para rutas; invierno para auroras",
+      "climate": "Oceánico frío",
+      "image": "/destinations/reikiavik.svg",
+      "featured": true
+    },
+    {
+      "id": "lisboa",
+      "name": "Lisboa",
+      "country": "Portugal",
+      "region": "europa",
+      "location": "Costa atlántica",
+      "label": "Calles con historia",
+      "subtitle": "Una ciudad que se recorre sin prisa.",
+      "description": "Miradores, tranvías históricos, azulejos y barrios llenos de vida sobre las colinas junto al río Tajo.",
+      "activities": [
+        "Recorrer Alfama",
+        "Miradores",
+        "Gastronomía local",
+        "Arquitectura"
+      ],
+      "bestSeason": "Primavera y otoño",
+      "climate": "Mediterráneo suave",
+      "image": "/destinations/lisboa.svg",
+      "featured": false
+    },
+    {
+      "id": "marrakech",
+      "name": "Marrakech",
+      "country": "Marruecos",
+      "region": "africa",
+      "location": "Centro de Marruecos",
+      "label": "Colores y contrastes",
+      "subtitle": "Piérdete entre mercados y palacios.",
+      "description": "Zocos vibrantes, palacios decorados y jardines que contrastan con los tonos cálidos de la ciudad histórica.",
+      "activities": [
+        "Mercados tradicionales",
+        "Visitar palacios",
+        "Jardines",
+        "Experiencias gastronómicas"
+      ],
+      "bestSeason": "Primavera y otoño",
+      "climate": "Cálido y seco",
+      "image": "/destinations/marrakech.svg",
+      "featured": false
+    },
+    {
+      "id": "bali",
+      "name": "Bali",
+      "country": "Indonesia",
+      "region": "asia",
+      "location": "Archipiélago indonesio",
+      "label": "Ritmo tropical",
+      "subtitle": "Arrozales, templos y mar en calma.",
+      "description": "Terrazas de arroz, templos, playas y pueblos donde naturaleza y cultura comparten protagonismo.",
+      "activities": [
+        "Terrazas de arroz",
+        "Templos",
+        "Playas",
+        "Senderos tropicales"
+      ],
+      "bestSeason": "Estación seca",
+      "climate": "Tropical",
+      "image": "/destinations/bali.svg",
+      "featured": false
+    },
+    {
+      "id": "banff",
+      "name": "Banff",
+      "country": "Canadá",
+      "region": "america",
+      "location": "Montañas Rocosas",
+      "label": "Bosques infinitos",
+      "subtitle": "Un refugio entre montañas y lagos.",
+      "description": "Picos nevados, bosques de coníferas y aguas de color esmeralda dentro de las Montañas Rocosas canadienses.",
+      "activities": [
+        "Caminatas",
+        "Lagos glaciares",
+        "Observación de fauna",
+        "Fotografía"
+      ],
+      "bestSeason": "Verano para senderismo; invierno para nieve",
+      "climate": "Alpino",
+      "image": "/destinations/banff.svg",
+      "featured": true
+    },
+    {
+      "id": "tofino",
+      "name": "Tofino",
+      "country": "Canadá",
+      "region": "america",
+      "location": "Isla de Vancouver",
+      "label": "Bosque y costa",
+      "subtitle": "Niebla, pinos y mar abierto para respirar distinto.",
+      "description": "Playas salvajes, bosques lluviosos y una costa serena donde el verde profundo se encuentra con el Pacífico.",
+      "activities": [
+        "Bosque lluvioso",
+        "Playas salvajes",
+        "Fauna costera",
+        "Cafés y miradores"
+      ],
+      "bestSeason": "Primavera a otoño",
+      "climate": "Oceánico templado",
+      "image": "/destinations/tofino.svg",
+      "featured": false
+    },
+    {
+      "id": "sydney",
+      "name": "Sídney",
+      "country": "Australia",
+      "region": "oceania",
+      "location": "Nueva Gales del Sur",
+      "label": "Ciudad y océano",
+      "subtitle": "Horizontes urbanos junto al Pacífico.",
+      "description": "Arquitectura icónica, paseos junto al puerto, playas y rincones naturales en una ciudad llena de movimiento.",
+      "activities": [
+        "Paseos costeros",
+        "Arquitectura",
+        "Playas",
+        "Recorridos urbanos"
+      ],
+      "bestSeason": "Primavera y otoño austral",
+      "climate": "Templado oceánico",
+      "image": "/destinations/sydney.svg",
+      "featured": false
+    }
+  ],
+  "flights": [
+    {
+      "id": "vuelo-torres-del-paine-1-1",
+      "destinationId": "torres-del-paine",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL101",
+      "origin": "Santiago (SCL)",
+      "arrival": "Puerto Natales (PNT)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 195,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 8
+    },
+    {
+      "id": "vuelo-torres-del-paine-1-2",
+      "destinationId": "torres-del-paine",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL102",
+      "origin": "Santiago (SCL)",
+      "arrival": "Puerto Natales (PNT)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 270,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-torres-del-paine-2-1",
+      "destinationId": "torres-del-paine",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL103",
+      "origin": "Santiago (SCL)",
+      "arrival": "Puerto Natales (PNT)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 255,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 8
+    },
+    {
+      "id": "vuelo-torres-del-paine-2-2",
+      "destinationId": "torres-del-paine",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL104",
+      "origin": "Santiago (SCL)",
+      "arrival": "Puerto Natales (PNT)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 330,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-torres-del-paine-3-1",
+      "destinationId": "torres-del-paine",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL105",
+      "origin": "Santiago (SCL)",
+      "arrival": "Puerto Natales (PNT)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 315,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 8
+    },
+    {
+      "id": "vuelo-torres-del-paine-3-2",
+      "destinationId": "torres-del-paine",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL106",
+      "origin": "Santiago (SCL)",
+      "arrival": "Puerto Natales (PNT)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 390,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-kioto-1-1",
+      "destinationId": "kioto",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL107",
+      "origin": "Santiago (SCL)",
+      "arrival": "Osaka-Kansai (KIX)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1180,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 9
+    },
+    {
+      "id": "vuelo-kioto-1-2",
+      "destinationId": "kioto",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL108",
+      "origin": "Santiago (SCL)",
+      "arrival": "Osaka-Kansai (KIX)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1255,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-kioto-2-1",
+      "destinationId": "kioto",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL109",
+      "origin": "Santiago (SCL)",
+      "arrival": "Osaka-Kansai (KIX)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1240,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 9
+    },
+    {
+      "id": "vuelo-kioto-2-2",
+      "destinationId": "kioto",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL110",
+      "origin": "Santiago (SCL)",
+      "arrival": "Osaka-Kansai (KIX)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1315,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-kioto-3-1",
+      "destinationId": "kioto",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL111",
+      "origin": "Santiago (SCL)",
+      "arrival": "Osaka-Kansai (KIX)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1300,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 9
+    },
+    {
+      "id": "vuelo-kioto-3-2",
+      "destinationId": "kioto",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL112",
+      "origin": "Santiago (SCL)",
+      "arrival": "Osaka-Kansai (KIX)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1375,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-reikiavik-1-1",
+      "destinationId": "reikiavik",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL113",
+      "origin": "Santiago (SCL)",
+      "arrival": "Keflavík (KEF)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1320,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 10
+    },
+    {
+      "id": "vuelo-reikiavik-1-2",
+      "destinationId": "reikiavik",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL114",
+      "origin": "Santiago (SCL)",
+      "arrival": "Keflavík (KEF)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1395,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-reikiavik-2-1",
+      "destinationId": "reikiavik",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL115",
+      "origin": "Santiago (SCL)",
+      "arrival": "Keflavík (KEF)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1380,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 10
+    },
+    {
+      "id": "vuelo-reikiavik-2-2",
+      "destinationId": "reikiavik",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL116",
+      "origin": "Santiago (SCL)",
+      "arrival": "Keflavík (KEF)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1455,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-reikiavik-3-1",
+      "destinationId": "reikiavik",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL117",
+      "origin": "Santiago (SCL)",
+      "arrival": "Keflavík (KEF)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1440,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 10
+    },
+    {
+      "id": "vuelo-reikiavik-3-2",
+      "destinationId": "reikiavik",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL118",
+      "origin": "Santiago (SCL)",
+      "arrival": "Keflavík (KEF)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1515,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-lisboa-1-1",
+      "destinationId": "lisboa",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL119",
+      "origin": "Santiago (SCL)",
+      "arrival": "Lisboa (LIS)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1060,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 11
+    },
+    {
+      "id": "vuelo-lisboa-1-2",
+      "destinationId": "lisboa",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL120",
+      "origin": "Santiago (SCL)",
+      "arrival": "Lisboa (LIS)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1135,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-lisboa-2-1",
+      "destinationId": "lisboa",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL121",
+      "origin": "Santiago (SCL)",
+      "arrival": "Lisboa (LIS)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1120,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 11
+    },
+    {
+      "id": "vuelo-lisboa-2-2",
+      "destinationId": "lisboa",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL122",
+      "origin": "Santiago (SCL)",
+      "arrival": "Lisboa (LIS)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1195,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-lisboa-3-1",
+      "destinationId": "lisboa",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL123",
+      "origin": "Santiago (SCL)",
+      "arrival": "Lisboa (LIS)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1180,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 11
+    },
+    {
+      "id": "vuelo-lisboa-3-2",
+      "destinationId": "lisboa",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL124",
+      "origin": "Santiago (SCL)",
+      "arrival": "Lisboa (LIS)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1255,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-marrakech-1-1",
+      "destinationId": "marrakech",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL125",
+      "origin": "Santiago (SCL)",
+      "arrival": "Marrakech (RAK)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1380,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 12
+    },
+    {
+      "id": "vuelo-marrakech-1-2",
+      "destinationId": "marrakech",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL126",
+      "origin": "Santiago (SCL)",
+      "arrival": "Marrakech (RAK)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1455,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-marrakech-2-1",
+      "destinationId": "marrakech",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL127",
+      "origin": "Santiago (SCL)",
+      "arrival": "Marrakech (RAK)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1440,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 12
+    },
+    {
+      "id": "vuelo-marrakech-2-2",
+      "destinationId": "marrakech",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL128",
+      "origin": "Santiago (SCL)",
+      "arrival": "Marrakech (RAK)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1515,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-marrakech-3-1",
+      "destinationId": "marrakech",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL129",
+      "origin": "Santiago (SCL)",
+      "arrival": "Marrakech (RAK)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1500,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 12
+    },
+    {
+      "id": "vuelo-marrakech-3-2",
+      "destinationId": "marrakech",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL130",
+      "origin": "Santiago (SCL)",
+      "arrival": "Marrakech (RAK)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1575,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-bali-1-1",
+      "destinationId": "bali",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL131",
+      "origin": "Santiago (SCL)",
+      "arrival": "Denpasar (DPS)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1550,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 13
+    },
+    {
+      "id": "vuelo-bali-1-2",
+      "destinationId": "bali",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL132",
+      "origin": "Santiago (SCL)",
+      "arrival": "Denpasar (DPS)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1625,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-bali-2-1",
+      "destinationId": "bali",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL133",
+      "origin": "Santiago (SCL)",
+      "arrival": "Denpasar (DPS)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1610,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 13
+    },
+    {
+      "id": "vuelo-bali-2-2",
+      "destinationId": "bali",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL134",
+      "origin": "Santiago (SCL)",
+      "arrival": "Denpasar (DPS)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1685,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-bali-3-1",
+      "destinationId": "bali",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL135",
+      "origin": "Santiago (SCL)",
+      "arrival": "Denpasar (DPS)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1670,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 13
+    },
+    {
+      "id": "vuelo-bali-3-2",
+      "destinationId": "bali",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL136",
+      "origin": "Santiago (SCL)",
+      "arrival": "Denpasar (DPS)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1745,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-banff-1-1",
+      "destinationId": "banff",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL137",
+      "origin": "Santiago (SCL)",
+      "arrival": "Calgary (YYC)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 940,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 14
+    },
+    {
+      "id": "vuelo-banff-1-2",
+      "destinationId": "banff",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL138",
+      "origin": "Santiago (SCL)",
+      "arrival": "Calgary (YYC)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1015,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-banff-2-1",
+      "destinationId": "banff",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL139",
+      "origin": "Santiago (SCL)",
+      "arrival": "Calgary (YYC)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1000,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 14
+    },
+    {
+      "id": "vuelo-banff-2-2",
+      "destinationId": "banff",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL140",
+      "origin": "Santiago (SCL)",
+      "arrival": "Calgary (YYC)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1075,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-banff-3-1",
+      "destinationId": "banff",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL141",
+      "origin": "Santiago (SCL)",
+      "arrival": "Calgary (YYC)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1060,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 14
+    },
+    {
+      "id": "vuelo-banff-3-2",
+      "destinationId": "banff",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL142",
+      "origin": "Santiago (SCL)",
+      "arrival": "Calgary (YYC)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1135,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-tofino-1-1",
+      "destinationId": "tofino",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL143",
+      "origin": "Santiago (SCL)",
+      "arrival": "Tofino (YAZ)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 980,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 15
+    },
+    {
+      "id": "vuelo-tofino-1-2",
+      "destinationId": "tofino",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL144",
+      "origin": "Santiago (SCL)",
+      "arrival": "Tofino (YAZ)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1055,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-tofino-2-1",
+      "destinationId": "tofino",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL145",
+      "origin": "Santiago (SCL)",
+      "arrival": "Tofino (YAZ)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1040,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 15
+    },
+    {
+      "id": "vuelo-tofino-2-2",
+      "destinationId": "tofino",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL146",
+      "origin": "Santiago (SCL)",
+      "arrival": "Tofino (YAZ)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1115,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-tofino-3-1",
+      "destinationId": "tofino",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL147",
+      "origin": "Santiago (SCL)",
+      "arrival": "Tofino (YAZ)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1100,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 15
+    },
+    {
+      "id": "vuelo-tofino-3-2",
+      "destinationId": "tofino",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL148",
+      "origin": "Santiago (SCL)",
+      "arrival": "Tofino (YAZ)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1175,
+      "currency": "USD",
+      "available": false,
+      "seatsLeft": 0
+    },
+    {
+      "id": "vuelo-sydney-1-1",
+      "destinationId": "sydney",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL149",
+      "origin": "Santiago (SCL)",
+      "arrival": "Sídney (SYD)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1430,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 16
+    },
+    {
+      "id": "vuelo-sydney-1-2",
+      "destinationId": "sydney",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL150",
+      "origin": "Santiago (SCL)",
+      "arrival": "Sídney (SYD)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22",
+      "price": 1505,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-sydney-2-1",
+      "destinationId": "sydney",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL151",
+      "origin": "Santiago (SCL)",
+      "arrival": "Sídney (SYD)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1490,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 16
+    },
+    {
+      "id": "vuelo-sydney-2-2",
+      "destinationId": "sydney",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL152",
+      "origin": "Santiago (SCL)",
+      "arrival": "Sídney (SYD)",
+      "departureDate": "2027-02-12",
+      "returnDate": "2027-02-19",
+      "price": 1565,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    },
+    {
+      "id": "vuelo-sydney-3-1",
+      "destinationId": "sydney",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL153",
+      "origin": "Santiago (SCL)",
+      "arrival": "Sídney (SYD)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1550,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 16
+    },
+    {
+      "id": "vuelo-sydney-3-2",
+      "destinationId": "sydney",
+      "airline": "Horizonte Demo Airlines",
+      "flightNumber": "SL154",
+      "origin": "Santiago (SCL)",
+      "arrival": "Sídney (SYD)",
+      "departureDate": "2027-03-12",
+      "returnDate": "2027-03-19",
+      "price": 1625,
+      "currency": "USD",
+      "available": true,
+      "seatsLeft": 3
+    }
+  ],
+  "hotels": [
+    {
+      "id": "hotel-torres-del-paine-1-1",
+      "destinationId": "torres-del-paine",
+      "name": "Refugio del Viento",
+      "location": "Patagonia chilena",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 85,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 3
+    },
+    {
+      "id": "hotel-torres-del-paine-1-2",
+      "destinationId": "torres-del-paine",
+      "name": "Mirador Austral",
+      "location": "Patagonia chilena",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 120,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-torres-del-paine-2-1",
+      "destinationId": "torres-del-paine",
+      "name": "Refugio del Viento",
+      "location": "Patagonia chilena",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 100,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 3
+    },
+    {
+      "id": "hotel-torres-del-paine-2-2",
+      "destinationId": "torres-del-paine",
+      "name": "Mirador Austral",
+      "location": "Patagonia chilena",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 135,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-torres-del-paine-3-1",
+      "destinationId": "torres-del-paine",
+      "name": "Refugio del Viento",
+      "location": "Patagonia chilena",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 115,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 3
+    },
+    {
+      "id": "hotel-torres-del-paine-3-2",
+      "destinationId": "torres-del-paine",
+      "name": "Mirador Austral",
+      "location": "Patagonia chilena",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 150,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-kioto-1-1",
+      "destinationId": "kioto",
+      "name": "Jardines de Kamo",
+      "location": "Región de Kansai",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 140,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 4
+    },
+    {
+      "id": "hotel-kioto-1-2",
+      "destinationId": "kioto",
+      "name": "Rincón del Bambú",
+      "location": "Región de Kansai",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 175,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-kioto-2-1",
+      "destinationId": "kioto",
+      "name": "Jardines de Kamo",
+      "location": "Región de Kansai",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 155,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 4
+    },
+    {
+      "id": "hotel-kioto-2-2",
+      "destinationId": "kioto",
+      "name": "Rincón del Bambú",
+      "location": "Región de Kansai",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 190,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-kioto-3-1",
+      "destinationId": "kioto",
+      "name": "Jardines de Kamo",
+      "location": "Región de Kansai",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 170,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 4
+    },
+    {
+      "id": "hotel-kioto-3-2",
+      "destinationId": "kioto",
+      "name": "Rincón del Bambú",
+      "location": "Región de Kansai",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 205,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-reikiavik-1-1",
+      "destinationId": "reikiavik",
+      "name": "Aurora del Norte",
+      "location": "Suroeste de Islandia",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 185,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 5
+    },
+    {
+      "id": "hotel-reikiavik-1-2",
+      "destinationId": "reikiavik",
+      "name": "Casa de Lava",
+      "location": "Suroeste de Islandia",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 220,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-reikiavik-2-1",
+      "destinationId": "reikiavik",
+      "name": "Aurora del Norte",
+      "location": "Suroeste de Islandia",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 200,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 5
+    },
+    {
+      "id": "hotel-reikiavik-2-2",
+      "destinationId": "reikiavik",
+      "name": "Casa de Lava",
+      "location": "Suroeste de Islandia",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 235,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-reikiavik-3-1",
+      "destinationId": "reikiavik",
+      "name": "Aurora del Norte",
+      "location": "Suroeste de Islandia",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 215,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 5
+    },
+    {
+      "id": "hotel-reikiavik-3-2",
+      "destinationId": "reikiavik",
+      "name": "Casa de Lava",
+      "location": "Suroeste de Islandia",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 250,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-lisboa-1-1",
+      "destinationId": "lisboa",
+      "name": "Terrazas del Tajo",
+      "location": "Costa atlántica",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 115,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 6
+    },
+    {
+      "id": "hotel-lisboa-1-2",
+      "destinationId": "lisboa",
+      "name": "Azulejo Boutique",
+      "location": "Costa atlántica",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 150,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-lisboa-2-1",
+      "destinationId": "lisboa",
+      "name": "Terrazas del Tajo",
+      "location": "Costa atlántica",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 130,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 6
+    },
+    {
+      "id": "hotel-lisboa-2-2",
+      "destinationId": "lisboa",
+      "name": "Azulejo Boutique",
+      "location": "Costa atlántica",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 165,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-lisboa-3-1",
+      "destinationId": "lisboa",
+      "name": "Terrazas del Tajo",
+      "location": "Costa atlántica",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 145,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 6
+    },
+    {
+      "id": "hotel-lisboa-3-2",
+      "destinationId": "lisboa",
+      "name": "Azulejo Boutique",
+      "location": "Costa atlántica",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 180,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-marrakech-1-1",
+      "destinationId": "marrakech",
+      "name": "Riad de la Luna",
+      "location": "Centro de Marruecos",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 100,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 7
+    },
+    {
+      "id": "hotel-marrakech-1-2",
+      "destinationId": "marrakech",
+      "name": "Palacio de los Jardines",
+      "location": "Centro de Marruecos",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 135,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-marrakech-2-1",
+      "destinationId": "marrakech",
+      "name": "Riad de la Luna",
+      "location": "Centro de Marruecos",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 115,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 7
+    },
+    {
+      "id": "hotel-marrakech-2-2",
+      "destinationId": "marrakech",
+      "name": "Palacio de los Jardines",
+      "location": "Centro de Marruecos",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 150,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-marrakech-3-1",
+      "destinationId": "marrakech",
+      "name": "Riad de la Luna",
+      "location": "Centro de Marruecos",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 130,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 7
+    },
+    {
+      "id": "hotel-marrakech-3-2",
+      "destinationId": "marrakech",
+      "name": "Palacio de los Jardines",
+      "location": "Centro de Marruecos",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 165,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-bali-1-1",
+      "destinationId": "bali",
+      "name": "Arrozales del Alba",
+      "location": "Archipiélago indonesio",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 120,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 8
+    },
+    {
+      "id": "hotel-bali-1-2",
+      "destinationId": "bali",
+      "name": "Brisa de Ubud",
+      "location": "Archipiélago indonesio",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 155,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-bali-2-1",
+      "destinationId": "bali",
+      "name": "Arrozales del Alba",
+      "location": "Archipiélago indonesio",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 135,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 8
+    },
+    {
+      "id": "hotel-bali-2-2",
+      "destinationId": "bali",
+      "name": "Brisa de Ubud",
+      "location": "Archipiélago indonesio",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 170,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-bali-3-1",
+      "destinationId": "bali",
+      "name": "Arrozales del Alba",
+      "location": "Archipiélago indonesio",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 150,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 8
+    },
+    {
+      "id": "hotel-bali-3-2",
+      "destinationId": "bali",
+      "name": "Brisa de Ubud",
+      "location": "Archipiélago indonesio",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 185,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-banff-1-1",
+      "destinationId": "banff",
+      "name": "Bosque Esmeralda",
+      "location": "Montañas Rocosas",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 155,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 9
+    },
+    {
+      "id": "hotel-banff-1-2",
+      "destinationId": "banff",
+      "name": "Lago de Cristal",
+      "location": "Montañas Rocosas",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 190,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-banff-2-1",
+      "destinationId": "banff",
+      "name": "Bosque Esmeralda",
+      "location": "Montañas Rocosas",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 170,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 9
+    },
+    {
+      "id": "hotel-banff-2-2",
+      "destinationId": "banff",
+      "name": "Lago de Cristal",
+      "location": "Montañas Rocosas",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 205,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-banff-3-1",
+      "destinationId": "banff",
+      "name": "Bosque Esmeralda",
+      "location": "Montañas Rocosas",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 185,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 9
+    },
+    {
+      "id": "hotel-banff-3-2",
+      "destinationId": "banff",
+      "name": "Lago de Cristal",
+      "location": "Montañas Rocosas",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 220,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-tofino-1-1",
+      "destinationId": "tofino",
+      "name": "Bruma del Pacífico",
+      "location": "Isla de Vancouver",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 165,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 10
+    },
+    {
+      "id": "hotel-tofino-1-2",
+      "destinationId": "tofino",
+      "name": "Cedros del Norte",
+      "location": "Isla de Vancouver",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 200,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-tofino-2-1",
+      "destinationId": "tofino",
+      "name": "Bruma del Pacífico",
+      "location": "Isla de Vancouver",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 180,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 10
+    },
+    {
+      "id": "hotel-tofino-2-2",
+      "destinationId": "tofino",
+      "name": "Cedros del Norte",
+      "location": "Isla de Vancouver",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 215,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-tofino-3-1",
+      "destinationId": "tofino",
+      "name": "Bruma del Pacífico",
+      "location": "Isla de Vancouver",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 195,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 10
+    },
+    {
+      "id": "hotel-tofino-3-2",
+      "destinationId": "tofino",
+      "name": "Cedros del Norte",
+      "location": "Isla de Vancouver",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 230,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": true,
+      "roomsLeft": 2
+    },
+    {
+      "id": "hotel-sydney-1-1",
+      "destinationId": "sydney",
+      "name": "Bahía del Sur",
+      "location": "Nueva Gales del Sur",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 175,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 11
+    },
+    {
+      "id": "hotel-sydney-1-2",
+      "destinationId": "sydney",
+      "name": "Horizonte Pacífico",
+      "location": "Nueva Gales del Sur",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22",
+      "nightlyPrice": 210,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-sydney-2-1",
+      "destinationId": "sydney",
+      "name": "Bahía del Sur",
+      "location": "Nueva Gales del Sur",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 190,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 11
+    },
+    {
+      "id": "hotel-sydney-2-2",
+      "destinationId": "sydney",
+      "name": "Horizonte Pacífico",
+      "location": "Nueva Gales del Sur",
+      "checkIn": "2027-02-12",
+      "checkOut": "2027-02-19",
+      "nightlyPrice": 225,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    },
+    {
+      "id": "hotel-sydney-3-1",
+      "destinationId": "sydney",
+      "name": "Bahía del Sur",
+      "location": "Nueva Gales del Sur",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 205,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Desayuno",
+        "Recepción 24 h"
+      ],
+      "available": true,
+      "roomsLeft": 11
+    },
+    {
+      "id": "hotel-sydney-3-2",
+      "destinationId": "sydney",
+      "name": "Horizonte Pacífico",
+      "location": "Nueva Gales del Sur",
+      "checkIn": "2027-03-12",
+      "checkOut": "2027-03-19",
+      "nightlyPrice": 240,
+      "currency": "USD",
+      "amenities": [
+        "Wi-Fi",
+        "Vista panorámica",
+        "Desayuno"
+      ],
+      "available": false,
+      "roomsLeft": 0
+    }
+  ],
+  "bookingPayload": {
+    "destinationId": "torres-del-paine",
+    "flightId": "vuelo-torres-del-paine-1-1",
+    "hotelId": "hotel-torres-del-paine-1-1",
+    "travelers": 1,
+    "rooms": 1,
+    "favorite": false,
+    "customer": {
+      "name": "Cliente Demo",
+      "email": "cliente@example.com"
+    },
+    "paymentMethod": "demo-card"
+  },
+  "voucher": {
+    "mode": "DEMO",
+    "bookingId": "SOAR-ABC12345",
+    "createdAt": "2026-11-28T12:00:00.000Z",
+    "destinationId": "torres-del-paine",
+    "destinationName": "Torres del Paine",
+    "country": "Chile",
+    "flight": {
+      "id": "vuelo-torres-del-paine-1-1",
+      "airline": "Soarlodge Demo Air",
+      "flightNumber": "SL101",
+      "origin": "Santiago (SCL)",
+      "arrival": "Puerto Natales (PNT)",
+      "departureDate": "2027-01-15",
+      "returnDate": "2027-01-22"
+    },
+    "hotel": {
+      "id": "hotel-torres-del-paine-1-1",
+      "name": "Refugio del Viento",
+      "location": "Patagonia chilena",
+      "checkIn": "2027-01-15",
+      "checkOut": "2027-01-22"
+    },
+    "travelers": 1,
+    "rooms": 1,
+    "favoriteApplied": false,
+    "paymentMethod": "demo-card",
+    "nights": 7,
+    "flightTotal": 195,
+    "hotelTotal": 595,
+    "subtotal": 790,
+    "packageDiscount": 63,
+    "favoriteDiscount": 0,
+    "total": 727,
+    "currency": "USD",
+    "isPackage": true,
+    "message": "Confirmación exclusivamente de demostración. No se efectuó ningún cobro ni reserva."
+  }
+}
